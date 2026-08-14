@@ -1,4 +1,4 @@
-# Kreative v3.2 - Myanmar Painting Marketplace
+# Kreative - Myanmar Painting Marketplace
 
 A marketplace for original physical painting artworks by Myanmar artists. The site is focused on painting sales only, with categories such as water color, oil painting, acrylic painting, ink painting, pastel painting, traditional painting, and mixed media painting.
 
